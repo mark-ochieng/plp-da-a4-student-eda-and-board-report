@@ -28,11 +28,11 @@ All dashboard filters were tested successfully.
 
 ### Dashboard Overview
 
-![Dashboard Overview](figures/dashboard_overview.png)
+![Dashboard Overview](figures/dashboard_overview.jpeg)
 
 ### Revenue Breakdowns
 
-![Revenue Breakdowns](figures/dashboard_breakdowns.png)
+![Revenue Breakdowns](figures/dashboard_breakdowns.jpeg)
 
 ## Data Source
 
